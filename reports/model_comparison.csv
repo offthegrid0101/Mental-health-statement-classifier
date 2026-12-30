@@ -1,0 +1,6 @@
+model,accuracy,macro_f1
+Majority class baseline,0.309,0.067
+Cosine similarity (counts),0.536,0.476
+Cosine similarity (TF-IDF),0.604,0.553
+Multinomial Naive Bayes,0.682,0.64
+Logistic Regression (TF-IDF),0.754,0.699
